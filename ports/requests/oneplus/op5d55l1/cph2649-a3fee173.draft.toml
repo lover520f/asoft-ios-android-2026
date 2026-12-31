@@ -96,10 +96,8 @@ return = "untested"
 #
 # [bluetooth]
 #   address_file: /mnt/vendor/efs/bluetooth/bt_addr is not there
-#   Only an AIDL IBluetoothHci is on this phone (android.hardware.bluetooth.IBluetoothHci/default).
-#   The format's bluetooth.hal has the one value "hidl": the engine's Bluetooth backend speaks HIDL. No HIDL
-#   IBluetoothHci was seen here, registered or declared, so try Bluetooth on the phone before [status] says
-#   anything about it. No key to write from these facts.
+# hal          = "aidl"    # only an AIDL IBluetoothHci is on this phone; with the default (hidl) the guest gets no controller
+# hal_instance = "default"    # the default
 #
 # [wifi]
 # interface           = "wlan0"    # the default
